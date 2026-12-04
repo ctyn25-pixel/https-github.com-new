@@ -1,3 +1,3 @@
 # app-ads.txt pentru aplicațiile lui Constantin Rotaru (AutoJurnal, SkyLog).
-# Înlocuiește pub-XXXXXXXXXXXXXXXX cu ID-ul tău de editor AdMob (AdMob > Setări > Informații cont).
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# ID de editor AdMob: pub-7545079894853401.
+google.com, pub-7545079894853401, DIRECT, f08c47fec0942fa0
